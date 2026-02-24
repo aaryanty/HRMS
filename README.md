@@ -1,6 +1,6 @@
 # HRMS - Human Resource Management System
 
-**🚀 Live App**: https://teal-souffle-ccc197.netlify.app/
+**🚀 Live App**: https://cozy-marzipan-a6f5c8.netlify.app/
 
 ## Project Overview
 
@@ -20,7 +20,7 @@ HRMS is a comprehensive Human Resource Management System designed to streamline 
 ### Backend
 - **Framework**: Django 6.0.1
 - **API**: Django REST Framework 3.16.1
-- **Database**: SQLite
+- **Database**: PostgreSQL
 - **CORS Support**: Django CORS Headers 4.9.0
 - **Language**: Python 3.13
 
